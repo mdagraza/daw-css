@@ -1,0 +1,197 @@
+@use '../foundations/vars';
+
+header {
+  grid-area: "header";
+
+  @media screen and (width < 992px) { //movil y tablet
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  img {
+    width: auto;
+    max-width: 100%;
+    max-height: 70px;
+  }
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap:3vw;
+  width: 100%;
+
+  .menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    @media screen and (width < 576px) { //movil
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    flex: {
+      wrap: nowrap;
+      grow: 1;
+      shrink: 0;
+      basis: 67%;
+    }
+
+    nav{
+      text-align: right;
+      display: flex;
+      justify-content: flex-end;
+      flex-grow: 1;
+      flex-shrink: 1;
+      gap: 2rem;
+
+
+      a{
+        text-decoration: none;
+        color: vars.$color_general;
+
+        &:hover{
+          color: vars.$color_secundario;
+        }
+      }
+    }
+
+
+  }
+
+  .action{
+
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    .buscador{
+      position:relative;
+
+      right: 0;
+
+      input{
+        height: 2rem;
+        width: 100%; //30ch
+        padding: 10px;
+        background-color: vars.$color_contrafondo;
+        border: none;
+        border-radius: 1rem;
+
+        //transition: width 0.3s;
+        transition: transform 0.3s ease, width 0.3s ease;
+        transform-origin: right;
+
+        z-index: 20;
+
+        @media screen and (width >= 992px) {
+          &:focus{ //No es perfecto, pero no quiero gastar más tiempo
+            border-radius: 0.9rem;
+            transform: scaleX(1.5);
+          }
+        }
+
+        @media screen and (width < 992px) { //movil y tablet
+          width: 30ch;
+        }
+      }
+
+      button{
+        position: absolute;
+        width: auto;
+        right: 7px;
+        top: 5px;
+        border:none;
+        background-color: vars.$color_contrafondo;
+        color: vars.$color_secundario;
+
+        z-index: 25;
+      }
+
+      &:hover{
+        button{
+          color: vars.$color_general;
+        }
+      }
+
+    }
+
+    .cesta_compra{
+      position: relative;
+
+      .caja_cesta{
+        width:5px;
+        height: 5px;
+        background-color: burlywood;
+        display: none;
+      }
+
+      a{
+        padding: 0.5rem;
+
+        text-decoration: none;
+        color: vars.$color_secundario;
+
+        &:hover{
+          color: vars.$color_general;
+
+          .cantidad_cesta{
+            background-color: vars.$color_secundario;
+            opacity: 0.3;
+          }
+        }
+
+        .cantidad_cesta{
+          position: absolute;
+          font-size: 8px;
+
+          color: white;
+          background-color: vars.$color_general;
+          padding: 0.3rem;
+          border-radius: 1rem;
+
+          top: 0;
+          right: 0;
+        }
+      }
+
+      &:hover{
+        .caja_cesta{
+          display: block;
+
+          animation: {
+            duration: 1s;
+            name: compra;
+            timing-function: ease-out;
+            iteration-count: infinite;
+          }
+        }
+      }
+    }
+
+  }
+}
+
+
+@keyframes compra {
+  0% {
+    transform: translate(0px, 0px);
+  }
+  20% {
+    transform: translate(5px, -8px);
+  }
+  45% {
+    transform: translate(10px, -12px);
+  }
+  70% {
+    transform: translate(15px, 4px);
+  }
+  90% {
+    transform: translate(19px, 13px);
+    background-color: burlywood;
+  }
+  100% { //dentro
+    transform: translate(20px, 16px);
+    background-color: vars.$color_general;
+  }
+}

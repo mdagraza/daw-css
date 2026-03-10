@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <title>Online shop</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="shortcut icon" href="images/favicon.ico" />
+</head>
+
+<body>
+  <header>
+    <div class="menu">
+      <div class="logo">
+        <a href="index.html"><img src="images/logo-t.png" alt="Logo web" /></a>
+      </div>
+      <nav class="menu-buttons">
+        <a href="producto-latas.html">Comida enlatada</a>
+        <a href="producto-chuches.html">Chuches</a>
+        <a href="producto-chocolate.html">Chocolate</a>
+      </nav>
+    </div>
+    </div>
+    <div class="action">
+      <div class="buscador">
+        <input name="buscar">
+        <button href="" class="material-icons">search</button>
+      </div>
+      <div class="cesta_compra">
+        <div class="caja_cesta"></div>
+        <a class="material-icons" href="#">
+          shopping_cart
+          <p class="cantidad_cesta">2</p>
+        </a>
+      </div>
+
+    </div>
+
+  </header>
+  <main>
+    <article class="sections">
+      <section class="section1">
+        <div class="imagenes">
+          <img src="images/productos/latas/lata1.jpg" alt="Producto enlatado 1" />
+          <img src="images/productos/latas/lata2.jpg" alt="Producto enlatado 2" />
+          <img src="images/productos/latas/lata3.jpg" alt="Producto enlatado 3" />
+          <img src="images/productos/latas/lata4.jpg" alt="Producto enlatado 4" />
+          <img src="images/productos/latas/lata5.jpg" alt="Producto enlatado 5" />
+        </div>
+        <div class="transparente">
+          <a href="producto-latas.html">
+            <h1>Comida enlatada</h1>
+          </a>
+        </div>
+      </section>
+      <section class="section2">
+        <div class="imagenes">
+          <img src="images/productos/chuches/chuche1.jpg" alt="Producto chuche 1" />
+          <img src="images/productos/chuches/chuche2.jpg" alt="Producto chuche 2" />
+          <img src="images/productos/chuches/chuche3.jpg" alt="Producto chuche 3" />
+          <img src="images/productos/chuches/chuche4.jpg" alt="Producto chuche 4" />
+          <img src="images/productos/chuches/chuche5.jpg" alt="Producto chuche 5" />
+        </div>
+        <div class="transparente">
+          <a href="producto-chuches.html">
+            <h1>Chuches</h1>
+          </a>
+        </div>
+      </section>
+      <section class="section3">
+        <div class="imagenes">
+          <img src="images/productos/chocolate/chocolate1.jpg" alt="Producto chocolate 1" />
+          <img src="images/productos/chocolate/chocolate2.jpg" alt="Producto chocolate 2" />
+          <img src="images/productos/chocolate/chocolate3.jpg" alt="Producto chocolate 3" />
+          <img src="images/productos/chocolate/chocolate4.jpg" alt="Producto chocolate 4" />
+          <img src="images/productos/chocolate/chocolate5.jpg" alt="Producto chocolate 5" />
+        </div>
+        <div class="transparente">
+          <a href="producto-chocolate.html">
+            <h1>Chocolate</h1>
+          </a>
+        </div>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <div class="f-menu">
+      <a href="#">Quiénes somos</a>
+      <a href="#">Preguntas frecuentes</a>
+      <a href="#">Contacto</a>
+    </div>
+    <div class="f-logo">
+      <a href="index.html"><img src="images/logo-t.png" alt="Logo web" /></a>
+    </div>
+  </footer>
+  <script>
+    //Duplicar los div de imagenes para el carrusel cuando carga por priemra vez
+    document.addEventListener("DOMContentLoaded", () => {
+      // Seleccionar todos los section
+      const sections = document.querySelectorAll("section");
+
+      sections.forEach(section => {
+        const originalDiv = section.querySelector("div.imagenes");
+        if (originalDiv) {
+          // Clonar el div e insertarlo con el aria-hidden
+          const nuevoDiv = originalDiv.cloneNode(true);
+          nuevoDiv.setAttribute("aria-hidden", "");
+          originalDiv.after(nuevoDiv);
+        }
+      });
+    });
+
+  </script>
+</body>
+
+</html>

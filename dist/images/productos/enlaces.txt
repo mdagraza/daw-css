@@ -1,0 +1,30 @@
+lata1 : https://www.amazon.es/LITORAL-Fabada-Asturiana-duplo-2x420g/dp/B0D5BMM862
+
+lata2: https://www.amazon.es/Litoral-Pote-gallego-430-g/dp/B00WGONBZO
+
+lata3: https://www.amazon.es/Litoral-Garbanzos-Espinacas-Paquete-Total/dp/B079ZYW5TG
+
+lata4:https://www.amazon.es/Hero-Ravioli-huevo-Platos-caseros/dp/B01LWK3DRM
+
+lata5:https://www.amazon.es/Amazon-Mecolotones-Mitades-Zumo-Manzana/dp/B0C8V7Q69C
+
+
+ch1: https://www.amazon.es/Mars-Surtido-Chocolatinas-formato-mini/dp/B01F52IW0M
+
+ch2: https://www.amazon.es/Caramelo-Masticable-Chuches-Halloween-Golosinas/dp/B00X9ZIB3G
+
+ch3: https://www.amazon.es/Fini-Surtido-Caramelos-Goma-Cubiertos/dp/B01N7XL9B4
+
+ch4: https://www.amazon.es/WertherS-Original-Caramelos-cl%C3%A1sicos-az%C3%BAcar/dp/B00DN9EIIA
+
+ch5: https://www.amazon.es/Haribo-Favoritos-Classic-Golosina-1000/dp/B07R3W23XR
+
+lat1: https://www.amazon.es/Milka-Favourites-Cheesecake-Envueltos-Individualmente/dp/B0DH811SL1
+
+lat2: https://www.amazon.es/AFTER-EIGHT-Surtido-bombones-chocolate/dp/B0B8SL1B3Z
+
+lat3: https://www.amazon.es/Lindt-Bombones-Lindor-Cornet-Leche/dp/B003WF092E
+
+lat4: https://www.amazon.es/Tirma-Ambros%C3%ADa-Chocolate-Avellanas-Unidades/dp/B01IV67AGG
+
+lat5: https://www.amazon.es/Milka-Chocolate-Leche-Ahorro-Tabletas/dp/B0949TGJ5X

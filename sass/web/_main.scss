@@ -1,0 +1,80 @@
+@use '../foundations/vars';
+@use '../foundations/mixins';
+
+main {
+  grid-area: "main";
+
+  article{
+    section{
+      overflow: hidden;
+
+      margin-bottom: 1rem;
+      padding: 1rem 0;
+      border: 1px solid vars.$color_general;
+      border-radius: 1rem;
+
+      display: flex;
+      gap: 1rem;
+
+      position: relative;
+
+      .transparente{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        @include mixins.transparente();
+
+        a{
+          text-decoration: none;
+          color: vars.$color_general;
+        }
+      }
+
+      &:hover {
+        .transparente{
+          @include mixins.transparente_hover;
+        }
+
+        .imagenes{
+          animation-play-state: paused;
+        }
+      }
+
+      .imagenes{
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+
+        animation: scrolling 10s linear infinite;
+
+        img{
+        flex: 1;
+        width: auto;
+        height: 250px;
+        display: block;
+        @media screen and (width < 576px) { //movil
+          height: 180px;
+        }
+        @media screen and (min-width: 576px) and (max-width:991px) { //tablet
+          height: 200px;
+        }
+
+        border: 1px solid vars.$color_secundario;
+        border-radius: 1rem;
+        }
+      }
+    }
+
+  }
+}
+
+
+@keyframes scrolling {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
